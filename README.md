@@ -41,7 +41,7 @@ Capstone Presentation: Dec 9 at 11:30pm
 - CI/CD Finalization
 - Documentation
 - Presentation
-  - Prepare a 5–7-minute live demo
+  - Prepare a 5-7 minute live demo
   - Prepare a 5-7 slide presentation
  
 ## Project Structure
