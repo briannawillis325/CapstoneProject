@@ -48,10 +48,16 @@ Capstone Presentation: Dec 9 at 11:30pm
 
 ```text
 Capstone-Project/
-├── diagrams/
-│   └── dashboard_architecture.png
 ├── docs/
 │   └── measles_dashboard.docx
+├── data/
+├─── diagrams/
+│   └──── dashboard_architecture.png
+├─── raw_data/
+│   └──── MeaslesCasesMap.csv
+│   └──── MeaslesCasesYear.csv
+├─── processed_data/
+
 ├── src/
 │   └── client.py
 │   └── server.py
