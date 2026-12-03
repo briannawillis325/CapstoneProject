@@ -1,6 +1,6 @@
 # National Measles Information Dashboard
 
-This project implements a Python-based REST API using FastAPI and SQLite for backend development, Streamlit to deploy a user interface, and Google Cloud Storage for data management. 
+This project implements a Python-based REST API using FastAPI and SQLite for backend development, Streamlit to deploy a user interface, and Amazon (AWS) S3 for data management. 
 
 ## Team Roles
 Brianna Willis: Backend development, data management, and testing.
@@ -56,12 +56,15 @@ Capstone-Project/
 ├─── raw_data/
 │   └──── MeaslesCasesMap.csv
 │   └──── MeaslesCasesYear.csv
+├─── CI/CD Setup/
+│   └── CI_CD.yml
 ├─── processed_data/
 
 ├── src/
 │   └── client.py
 │   └── server.py
 │   └── main.py
+│   └── backup_s3.py
 ├── .gitignore
 ├── requirements.txt
 └── README.md
