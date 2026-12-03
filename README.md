@@ -56,6 +56,7 @@ Capstone-Project/
 ├─── raw_data/
 │   └──── MeaslesCasesMap.csv
 │   └──── MeaslesCasesYear.csv
+│   └──── MeaslesKindergartenVaccinations.csv
 ├─── CI/CD Setup/
 │   └── CI_CD.yml
 ├─── processed_data/
