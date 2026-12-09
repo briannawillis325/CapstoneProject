@@ -4,4 +4,7 @@ pandas
 boto3
 requests
 pytest
-httpx
+httpx2
+PyYAML
+lark
+streamlit
