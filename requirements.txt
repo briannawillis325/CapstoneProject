@@ -8,3 +8,4 @@ httpx2
 PyYAML
 lark
 streamlit
+plotly.express
