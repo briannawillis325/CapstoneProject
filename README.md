@@ -76,7 +76,7 @@ Capstone-Project/
 └── README.md
 ```
 
-## 1. Environment Setup (All Developers)
+## 1. Environment Setup
 
 Clone the GitHub repository and navigate to the project root.
 
