@@ -1,0 +1,43 @@
+name: Measles CI/CD Pipeline
+
+#Trigger push and pull requests targetting main
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+
+#container that separates tasks
+#jobs
+jobs:
+  #name of the job
+  Measles_CI_CD:
+    #virtual machiene (GitHub-hosted cloud runner)
+    runs-on: ubuntu-latest
+    #description of the job (sequential in order)
+    steps:
+      #checks code into workspace
+      #"${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}" --depth 1
+      #"https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" .
+      - name: Checkout Code
+      - uses: actions/checkout@v4
+
+      #sets up Python environment
+      - name: Set up Python
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      #installs dependencies from requirements.txt file
+      - name: Install dependencies
+      - run: pip install -r requirements.txt
+
+      #runs the tests using pytest
+      - name: Run tests
+      - run: pytest
+
+      #basically a print statement
+      - run: echo "Deploying...Measles CI/CD"
