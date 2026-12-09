@@ -74,17 +74,17 @@ with tot_cases:
 with avg_vax:
     #display vaccination rate as percentage with 2 decimal places
     st.metric("Average Vaccination Rate in the US (2025-26)", 
-              f"{df_Svax['estimated_percent_vaccinated'].mean():.2f}")
+              f"{df_Svax['estimated_percent_vaccinated'].mean():.2f}%")
 with Max_location:
     #display location with highest vaccination rate and the rate as percentage with 2 decimal places
     max_vax = df_Svax.nlargest(3, "estimated_percent_vaccinated").iloc[0]
     st.metric("Highest Kindergarten Vaccination Rate", 
-              f"{max_vax['location']} ({max_vax['estimated_percent_vaccinated']:.2f})")
+              f"{max_vax['location']} ({max_vax['estimated_percent_vaccinated']:.2f}%)")
 with Min_location:
     #display location with lowest vaccination rate and the rate as percentage with 2 decimal places
     min_vax = df_Svax.nsmallest(3, "estimated_percent_vaccinated").iloc[0]
     st.metric("Lowest Kindergarten Vaccination Rate", 
-              f"{min_vax['location']} ({min_vax['estimated_percent_vaccinated']:.2f})")
+              f"{min_vax['location']} ({min_vax['estimated_percent_vaccinated']:.2f}%)")
 
 st.divider()
 
