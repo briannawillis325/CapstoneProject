@@ -4,7 +4,7 @@ This project implements a Python-based REST API using FastAPI and SQLite for bac
 
 ## Team Roles
 Brianna Willis: Backend development, data management, and testing.
-Xa'nah Greene: Frontend development, data visualization, and (Continuous Integration and Continuous Delivery) CI/CD setup.
+Xa'Nah Greene: Frontend development, data visualization, and (Continuous Integration and Continuous Delivery) CI/CD setup.
 
 ## Planned Milestones
 Capstone Project Planning Phase 1: Dec 2 at 11:30pm
@@ -312,6 +312,12 @@ to prevent modifications to the application's
 production dataset.
 
 ## 7. CI/CD Layer
+Automatic pipeline that validates code quality and functionality of every push and pull request.
+
+- Environmeny Setup: Ubuntu-latest (Python 3.12) and installs depndencies from requirements.txt
+- Code Quality (flake8): Syntax errors, undefined variables, and functionality
+- Automated Testing (pytest)
+- Deployment
 
 ## 8. Documentation
 
