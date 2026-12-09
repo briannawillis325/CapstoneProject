@@ -48,6 +48,9 @@ Capstone Presentation: Dec 9 at 11:30pm
 
 ```text
 Capstone-Project/
+├── .github/
+│   └── workflows/
+│   └──── CI_CD.yml
 ├── docs/
 │   └── measles_dashboard.docx
 ├── data/
@@ -57,15 +60,17 @@ Capstone-Project/
 │   └──── MeaslesCasesMap.csv
 │   └──── MeaslesCasesYear.csv
 │   └──── MeaslesKindergartenVaccinations.csv
-├─── CI/CD Setup/
-│   └── CI_CD.yml
 ├─── processed_data/
-
+│   └──── measles.db
 ├── src/
 │   └── client.py
 │   └── server.py
 │   └── main.py
 │   └── backup_s3.py
+├── tests/
+│   └── performance.py
+│   └── test_server.py
+│   └── test_frontend.py
 ├── .gitignore
 ├── requirements.txt
 └── README.md
